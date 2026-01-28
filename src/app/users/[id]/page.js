@@ -7,7 +7,6 @@ async function getUser(id) {
     return null;
   }
 
-  console.log(res, "res");
   return res.json();
 }
 
